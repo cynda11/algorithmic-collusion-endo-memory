@@ -1,0 +1,10 @@
+target/
+runs/
+anatomy-export/
+__pycache__/
+.venv/
+*.zip
+*.log
+*.pdf
+*.csv
+appendix-figures/checkpoint_panel_table.tex
